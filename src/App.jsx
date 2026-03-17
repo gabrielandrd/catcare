@@ -6,7 +6,7 @@ const TASK_TEMPLATES = [
   { id: "feed-morning", icon: "🍽️", label: "Café da manhã", category: "feed", time: "08:00" },
   { id: "feed-lunch", icon: "🥣", label: "Almoço", category: "feed", time: "12:00" },
   { id: "feed-dinner", icon: "🍖", label: "Janta", category: "feed", time: "18:00" },
-  { id: "litter", icon: "🪣", label: "Limpar caixinha", category: "litter", time: "09:00" },
+  { id: "litter", icon: "🚰", label: "Limpar caixinha", category: "litter", time: "09:00" },
   { id: "water", icon: "💧", label: "Trocar água", category: "water", time: "08:00" },
   { id: "play", icon: "🧶", label: "Hora de brincar", category: "play", time: "19:00" },
 ];
